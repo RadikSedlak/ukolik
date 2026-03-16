@@ -1,4 +1,4 @@
-# Shrnutí dnešního cvičení – Python
+# Dnešní cvičení
 
 - **Kontrola hesla:** ověření délky, číslic, velkých písmen, symbolů a zakázaných slov.  
 - **EKG signál:** načtení ze souboru, výpočet min/max/průměr a vykreslení grafu.  
